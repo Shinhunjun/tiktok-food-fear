@@ -1,0 +1,23 @@
+mode,direction,category,topic_ids,n_topics,fear,nonfear,total,fear_pct,overall_fear_pct,fear_lift_vs_overall,manual_notes
+comments,Fear-overrepresented,GMO / bioengineered / industrial ingredients,"336, 546",2,415,57,472,87.92372881355932,18.30495219005128,69.61877662350804,GMO and genetically modified crop debate; Bioengineered ingredients
+comments,Fear-overrepresented,Seed oils and industrial fats,"218, 588, 1455",3,506,137,643,78.69362363919129,18.30495219005128,60.388671449140006,"Seed oils, canola oil; Palm oil; Seed oil good/bad debate"
+comments,Fear-overrepresented,Toxicity and food-safety risk,"421, 938, 874, 787",4,462,89,551,83.8475499092559,18.30495219005128,65.54259771920462,Grapes toxic to dogs; Cyanide/arsenic and toxic substances; Raw food and travel-related food risk; Raw shrimp / lime / raw seafood
+comments,Fear-overrepresented,"Chemicals, pesticides, and additives","443, 466",2,276,156,432,63.888888888888886,18.30495219005128,45.583936698837604,Chemicals and pesticides; US-vs-Europe ingredient comparison
+comments,Fear-overrepresented,Institutional distrust,"404, 775, 1006",3,365,88,453,80.5739514348786,18.30495219005128,62.26899924482731,"FDA, pharma, government, corporations; Gates/WEF/population-control framing; Population agenda/control framing"
+comments,Fear-overrepresented,Organic / purity skepticism,430,1,154,77,231,66.66666666666666,18.30495219005128,48.361714476615376,"Organic, USDA, certified food skepticism"
+comments,Fear-overrepresented,Body metrics and health anxiety,295,1,226,111,337,67.06231454005935,18.30495219005128,48.757362350008066,Weight/height adequacy discussion
+comments,Fear-overrepresented,Metabolic and chronic-health concern,1045,1,65,19,84,77.38095238095238,18.30495219005128,59.0760001909011,"Blood sugar, thyroid, healthcare"
+transcripts,Fear-overrepresented,Hormone-risk food lists,15,1,60,31,91,65.93406593406593,14.706764172956344,51.22730176110959,Testosterone-lowering food lists
+transcripts,Fear-overrepresented,Zoonotic disease and outbreak risk,55,1,18,15,33,54.54545454545454,14.706764172956344,39.83869037249819,Animal-to-human virus spread
+transcripts,Fear-overrepresented,Foodborne illness and raw-food risk,47,1,17,22,39,43.58974358974359,14.706764172956344,28.882979416787247,Raw sprouts/oysters/food poisoning
+transcripts,Fear-overrepresented,Institutional distrust,16,1,31,54,85,36.470588235294116,14.706764172956344,21.763824062337772,Poisoned food/water and system distrust
+transcripts,Fear-overrepresented,Kitchen plastics and microplastics,4,1,48,111,159,30.18867924528302,14.706764172956344,15.481915072326675,"Plastic cutting boards, PFAS, dishwasher pods"
+transcripts,Fear-overrepresented,Natural-medicine and health-risk claims,"9, 18",2,35,157,192,18.229166666666664,14.706764172956344,3.52240249371032,"Garlic, blood pressure, heavy metals; Honey authenticity and natural-health discourse"
+comments,Non-Fear-overrepresented,Recipes and cooking practice,"636, 659, 363",3,4,564,568,0.7042253521126761,18.30495219005128,-17.600726837938605,Batch cooking; Zucchini cooking; Cookbook and recipe requests
+comments,Non-Fear-overrepresented,Kitchen tools and storage,352,1,4,280,284,1.4084507042253522,18.30495219005128,-16.89650148582593,Containers and food storage
+comments,Non-Fear-overrepresented,Taste reactions and compliments,"292, 752",2,5,454,459,1.0893246187363834,18.30495219005128,-17.215627571314897,Looks delish / positive food reaction; Yum / looks good
+comments,Non-Fear-overrepresented,Supportive social feedback,"300, 473",2,5,536,541,0.9242144177449169,18.30495219005128,-17.380737772306365,Proud / doing amazing; Talent compliments
+transcripts,Non-Fear-overrepresented,Kitchen skills and tools,22,1,0,73,73,0.0,14.706764172956344,-14.706764172956344,Cutting/chopping/knife skills
+transcripts,Non-Fear-overrepresented,Kitchen hacks and home improvement,8,1,2,114,116,1.7241379310344827,14.706764172956344,-12.982626241921862,Kitchen hacks and space
+transcripts,Non-Fear-overrepresented,Kitchen cleaning and maintenance,17,1,2,82,84,2.380952380952381,14.706764172956344,-12.325811792003963,Cleaning kitchen tools
+transcripts,Non-Fear-overrepresented,Gratitude / celebratory affect,"45, 49",2,0,77,77,0.0,14.706764172956344,-14.706764172956344,Beautiful day / gratitude; Happy birthday / celebration

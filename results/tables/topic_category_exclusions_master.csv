@@ -1,0 +1,16 @@
+mode,topic,reason,manual_note,representation,fear,nonfear,total,fear_pct,overall_fear_pct
+comments,921,repeated short phrase,fast food lies,"lies, fast food, fast, fast foods, food, bad fast",96,0,96,100.0,18.30495219005128
+comments,877,repeated request phrase,offer please,"offer, darling, available, lovely, plz, thank",100,2,102,98.0392156862745,18.30495219005128
+comments,873,repeated short phrase,no more burgers,"burgers, burger, genocide, land, sea, gross",100,3,103,97.0873786407767,18.30495219005128
+comments,493,brand pun / meme-like cluster,unlucky/lucky charms,"unlucky, lucky, evil, virtual, charm, bad luck",184,14,198,92.92929292929291,18.30495219005128
+comments,348,off-domain recovery/religious support,May Allah grant shifa,"allah, grant, ameen, heal, recover, cure",247,39,286,86.36363636363636,18.30495219005128
+comments,323,off-domain event-specific cluster,pilot/emergency story,"pilot, vip, priority, hero, landing, emergency",234,75,309,75.72815533980582,18.30495219005128
+comments,330,off-domain relationship/life story,first love/marriage,"married, fell love, intense, years later, fell, met",0,300,300,0.0,18.30495219005128
+comments,335,repeated code phrase,Manuscript67,"just post, intrigued, offended, damage, clearly, moment",0,296,296,0.0,18.30495219005128
+comments,383,repeated code phrase,Manuscript 67,"shoe, need read, downfall, maria, joyful, gratitude",0,259,259,0.0,18.30495219005128
+comments,327,animal-health support but not food-fear mechanism,puppy/parvo support,"puppy, survived, puppies, vet, pup, litter",1,302,303,0.33003300330033,18.30495219005128
+transcripts,23,mostly non-English / mixed relevance,multi-language harmful foods,"die, cold, mother, mindful, filter, healthy",14,56,70,20.0,14.706764172956344
+transcripts,7,mostly non-English / mixed relevance,Chinese food/health clips,"china, head, nutrition, chinese, shut, scared",19,107,126,15.07936507936508,14.706764172956344
+transcripts,28,comedy/off-domain,coworker food poisoning joke,"fuck, like look, likely, honest, cover, asked",0,61,61,0.0,14.706764172956344
+transcripts,35,scripted comedy/off-domain,poisoned food joke,"baby, god, fine, die, times, yes",0,49,49,0.0,14.706764172956344
+transcripts,42,off-domain day-of-week audio,Monday-Friday audio,"friday, wear, allowed, ass, alright, days",0,41,41,0.0,14.706764172956344

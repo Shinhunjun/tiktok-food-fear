@@ -1,0 +1,252 @@
+group,stratum,N,n,frac
+control,balanced diet | 2020,625,285,0.456
+control,balanced diet | 2021,1340,417,0.3111940298507463
+control,balanced diet | 2022,2883,611,0.21193201526188
+control,balanced diet | 2023,16036,1441,0.08986031429284111
+control,balanced diet | 2024,32663,2057,0.06297645654104032
+control,balanced diet | 2025,41857,2329,0.055641828129106244
+control,batch cooking | 2020,74,61,0.8243243243243243
+control,batch cooking | 2021,202,144,0.7128712871287128
+control,batch cooking | 2022,570,272,0.47719298245614034
+control,batch cooking | 2023,1632,460,0.2818627450980392
+control,batch cooking | 2024,2807,603,0.2148200926255789
+control,batch cooking | 2025,8137,1027,0.1262135922330097
+control,cooking tips | 2020,702,302,0.4301994301994302
+control,cooking tips | 2021,924,346,0.37445887445887444
+control,cooking tips | 2022,1961,504,0.2570117287098419
+control,cooking tips | 2023,4591,771,0.16793726856893923
+control,cooking tips | 2024,6783,937,0.13813946631284094
+control,cooking tips | 2025,14824,1386,0.09349703184025904
+control,easy healthy meals | 2020,15,13,0.8666666666666667
+control,easy healthy meals | 2021,18,15,0.8333333333333334
+control,easy healthy meals | 2022,83,76,0.9156626506024096
+control,easy healthy meals | 2023,201,161,0.8009950248756219
+control,easy healthy meals | 2024,381,222,0.5826771653543307
+control,easy healthy meals | 2025,989,358,0.3619817997977755
+control,fiber rich foods | 2020,8,8,1.0
+control,fiber rich foods | 2021,5,3,0.6
+control,fiber rich foods | 2022,79,54,0.6835443037974683
+control,fiber rich foods | 2023,546,266,0.48717948717948717
+control,fiber rich foods | 2024,1734,474,0.27335640138408307
+control,fiber rich foods | 2025,3640,687,0.18873626373626373
+control,food education | 2020,68,62,0.9117647058823529
+control,food education | 2021,118,85,0.7203389830508474
+control,food education | 2022,410,230,0.5609756097560976
+control,food education | 2023,935,348,0.37219251336898396
+control,food education | 2024,1471,437,0.29707681849082257
+control,food education | 2025,3314,655,0.19764634882317442
+control,healthy breakfast ideas | 2020,117,112,0.9572649572649573
+control,healthy breakfast ideas | 2021,171,149,0.8713450292397661
+control,healthy breakfast ideas | 2022,285,192,0.6736842105263158
+control,healthy breakfast ideas | 2023,635,287,0.4519685039370079
+control,healthy breakfast ideas | 2024,1351,418,0.30940044411547
+control,healthy breakfast ideas | 2025,1846,489,0.2648970747562297
+control,healthy food swaps | 2020,12,7,0.5833333333333334
+control,healthy food swaps | 2021,40,22,0.55
+control,healthy food swaps | 2022,164,146,0.8902439024390244
+control,healthy food swaps | 2023,285,192,0.6736842105263158
+control,healthy food swaps | 2024,273,188,0.6886446886446886
+control,healthy food swaps | 2025,408,230,0.5637254901960784
+control,healthy lifestyle tips | 2020,18,15,0.8333333333333334
+control,healthy lifestyle tips | 2021,44,44,1.0
+control,healthy lifestyle tips | 2022,365,162,0.4438356164383562
+control,healthy lifestyle tips | 2023,522,260,0.49808429118773945
+control,healthy lifestyle tips | 2024,1100,378,0.34363636363636363
+control,healthy lifestyle tips | 2025,1006,361,0.3588469184890656
+control,healthy lunch ideas | 2020,20,15,0.75
+control,healthy lunch ideas | 2021,36,30,0.8333333333333334
+control,healthy lunch ideas | 2022,92,78,0.8478260869565217
+control,healthy lunch ideas | 2023,206,149,0.7233009708737864
+control,healthy lunch ideas | 2024,568,271,0.477112676056338
+control,healthy lunch ideas | 2025,659,292,0.44309559939301973
+control,healthy recipes | 2020,1002,360,0.3592814371257485
+control,healthy recipes | 2021,1890,495,0.2619047619047619
+control,healthy recipes | 2022,4586,771,0.16812036633231575
+control,healthy recipes | 2023,10564,1170,0.11075350246118894
+control,healthy recipes | 2024,14214,1357,0.09546925566343042
+control,healthy recipes | 2025,19970,1608,0.08052078117175764
+control,healthy snacks | 2020,1066,372,0.34896810506566606
+control,healthy snacks | 2021,1901,496,0.2609153077327722
+control,healthy snacks | 2022,3577,681,0.19038300251607493
+control,healthy snacks | 2023,12544,1275,0.1016422193877551
+control,healthy snacks | 2024,17083,1488,0.08710413861733887
+control,healthy snacks | 2025,41302,2313,0.056002130647426276
+control,how to eat healthy | 2020,65,51,0.7846153846153846
+control,how to eat healthy | 2021,123,94,0.7642276422764228
+control,how to eat healthy | 2022,299,197,0.6588628762541806
+control,how to eat healthy | 2023,565,271,0.479646017699115
+control,how to eat healthy | 2024,656,292,0.4451219512195122
+control,how to eat healthy | 2025,1004,361,0.3595617529880478
+control,kitchen tips | 2020,370,219,0.5918918918918918
+control,kitchen tips | 2021,418,233,0.5574162679425837
+control,kitchen tips | 2022,977,356,0.36438075742067555
+control,kitchen tips | 2023,3081,632,0.20512820512820512
+control,kitchen tips | 2024,4841,792,0.16360256145424498
+control,kitchen tips | 2025,6282,902,0.14358484559057624
+control,meal prep ideas | 2020,47,40,0.851063829787234
+control,meal prep ideas | 2021,184,154,0.8369565217391305
+control,meal prep ideas | 2022,411,231,0.5620437956204379
+control,meal prep ideas | 2023,1352,419,0.3099112426035503
+control,meal prep ideas | 2024,2500,569,0.2276
+control,meal prep ideas | 2025,5213,822,0.15768271628620756
+control,mindful eating | 2020,70,60,0.8571428571428571
+control,mindful eating | 2021,292,194,0.6643835616438356
+control,mindful eating | 2022,914,344,0.37636761487964987
+control,mindful eating | 2023,4633,775,0.1672782214547809
+control,mindful eating | 2024,13420,1319,0.09828614008941877
+control,mindful eating | 2025,14450,1368,0.09467128027681661
+control,nutrition facts | 2020,146,107,0.7328767123287672
+control,nutrition facts | 2021,355,214,0.6028169014084507
+control,nutrition facts | 2022,1212,396,0.32673267326732675
+control,nutrition facts | 2023,2416,559,0.23137417218543047
+control,nutrition facts | 2024,3600,683,0.1897222222222222
+control,nutrition facts | 2025,6809,939,0.13790571302687618
+control,plant based meals | 2020,31,20,0.6451612903225806
+control,plant based meals | 2021,107,85,0.794392523364486
+control,plant based meals | 2022,444,240,0.5405405405405406
+control,plant based meals | 2023,905,342,0.37790055248618787
+control,plant based meals | 2024,1495,440,0.29431438127090304
+control,plant based meals | 2025,2811,603,0.21451440768409819
+control,quick healthy dinner | 2020,36,33,0.9166666666666666
+control,quick healthy dinner | 2021,48,42,0.875
+control,quick healthy dinner | 2022,90,81,0.9
+control,quick healthy dinner | 2023,164,141,0.8597560975609756
+control,quick healthy dinner | 2024,311,201,0.6463022508038585
+control,quick healthy dinner | 2025,665,294,0.4421052631578947
+control,sustainable eating | 2020,6,4,0.6666666666666666
+control,sustainable eating | 2021,13,13,1.0
+control,sustainable eating | 2022,73,58,0.7945205479452054
+control,sustainable eating | 2023,275,189,0.6872727272727273
+control,sustainable eating | 2024,504,256,0.5079365079365079
+control,sustainable eating | 2025,778,317,0.4074550128534704
+control,vitamin rich foods | 2020,3,3,1.0
+control,vitamin rich foods | 2021,7,5,0.7142857142857143
+control,vitamin rich foods | 2022,41,30,0.7317073170731707
+control,vitamin rich foods | 2023,255,182,0.7137254901960784
+control,vitamin rich foods | 2024,659,292,0.44309559939301973
+control,vitamin rich foods | 2025,1525,444,0.29114754098360657
+control,weeknight dinners | 2020,7,7,1.0
+control,weeknight dinners | 2021,44,34,0.7727272727272727
+control,weeknight dinners | 2022,186,155,0.8333333333333334
+control,weeknight dinners | 2023,624,284,0.4551282051282051
+control,weeknight dinners | 2024,2005,510,0.2543640897755611
+control,weeknight dinners | 2025,9884,1132,0.11452853095912587
+fear,artificial ingredients | 2020,12,12,1.0
+fear,artificial ingredients | 2021,58,54,0.9310344827586207
+fear,artificial ingredients | 2022,468,431,0.9209401709401709
+fear,artificial ingredients | 2023,1569,1043,0.6647546207775653
+fear,artificial ingredients | 2024,3228,1497,0.4637546468401487
+fear,artificial ingredients | 2025,7136,2225,0.3117993273542601
+fear,artificial ingredients | 2026,892,732,0.820627802690583
+fear,avoid these foods | 2020,9,9,1.0
+fear,avoid these foods | 2021,56,55,0.9821428571428571
+fear,avoid these foods | 2022,146,145,0.9931506849315068
+fear,avoid these foods | 2023,342,313,0.9152046783625731
+fear,avoid these foods | 2024,676,597,0.8831360946745562
+fear,avoid these foods | 2025,1138,889,0.781195079086116
+fear,avoid these foods | 2026,140,135,0.9642857142857143
+fear,cancer food | 2020,38,36,0.9473684210526315
+fear,cancer food | 2021,115,110,0.9565217391304348
+fear,cancer food | 2022,268,248,0.9253731343283582
+fear,cancer food | 2023,481,411,0.8544698544698545
+fear,cancer food | 2024,671,501,0.7466467958271237
+fear,cancer food | 2025,791,716,0.9051833122629582
+fear,cancer food | 2026,71,67,0.9436619718309859
+fear,contaminated food | 2020,5,5,1.0
+fear,contaminated food | 2021,4,4,1.0
+fear,contaminated food | 2022,29,28,0.9655172413793104
+fear,contaminated food | 2023,195,184,0.9435897435897436
+fear,contaminated food | 2024,871,578,0.6636050516647531
+fear,contaminated food | 2025,2146,1220,0.5684995340167754
+fear,contaminated food | 2026,395,332,0.8405063291139241
+fear,dangerous food | 2020,60,57,0.95
+fear,dangerous food | 2021,103,98,0.9514563106796117
+fear,dangerous food | 2022,139,129,0.9280575539568345
+fear,dangerous food | 2023,454,415,0.9140969162995595
+fear,dangerous food | 2024,1337,696,0.5205684367988033
+fear,dangerous food | 2025,1988,1175,0.5910462776659959
+fear,dangerous food | 2026,259,192,0.7413127413127413
+fear,food additives | 2020,3,3,1.0
+fear,food additives | 2021,25,25,1.0
+fear,food additives | 2022,135,122,0.9037037037037037
+fear,food additives | 2023,579,389,0.6718480138169257
+fear,food additives | 2024,987,675,0.6838905775075987
+fear,food additives | 2025,2159,1141,0.5284854099119963
+fear,food additives | 2026,162,126,0.7777777777777778
+fear,food poison | 2020,967,819,0.8469493278179938
+fear,food poison | 2021,1913,1152,0.6021955044432828
+fear,food poison | 2022,13396,3049,0.22760525530008957
+fear,food poison | 2023,6854,2181,0.3182083454916837
+fear,food poison | 2024,9872,2617,0.26509319286871963
+fear,food poison | 2025,19154,3646,0.19035188472381748
+fear,food poison | 2026,989,828,0.8372093023255814
+fear,foods to avoid | 2020,113,108,0.9557522123893806
+fear,foods to avoid | 2021,274,246,0.8978102189781022
+fear,foods to avoid | 2022,666,545,0.8183183183183184
+fear,foods to avoid | 2023,1723,1093,0.6343586767266396
+fear,foods to avoid | 2024,3193,1488,0.46601941747572817
+fear,foods to avoid | 2025,5441,1943,0.3571034736261717
+fear,foods to avoid | 2026,629,494,0.7853736089030207
+fear,harmful food | 2020,7,7,1.0
+fear,harmful food | 2021,13,12,0.9230769230769231
+fear,harmful food | 2022,54,48,0.8888888888888888
+fear,harmful food | 2023,184,158,0.8586956521739131
+fear,harmful food | 2024,537,269,0.5009310986964618
+fear,harmful food | 2025,575,401,0.697391304347826
+fear,harmful food | 2026,54,45,0.8333333333333334
+fear,hidden ingredients | 2020,8,8,1.0
+fear,hidden ingredients | 2021,17,14,0.8235294117647058
+fear,hidden ingredients | 2022,67,61,0.9104477611940298
+fear,hidden ingredients | 2023,234,200,0.8547008547008547
+fear,hidden ingredients | 2024,473,424,0.8964059196617337
+fear,hidden ingredients | 2025,1809,1120,0.619126589275843
+fear,hidden ingredients | 2026,202,123,0.6089108910891089
+fear,high fructose corn syrup | 2020,16,16,1.0
+fear,high fructose corn syrup | 2021,53,47,0.8867924528301887
+fear,high fructose corn syrup | 2022,357,297,0.8319327731092437
+fear,high fructose corn syrup | 2023,1029,805,0.782312925170068
+fear,high fructose corn syrup | 2024,1711,1090,0.6370543541788428
+fear,high fructose corn syrup | 2025,3551,1570,0.4421289777527457
+fear,high fructose corn syrup | 2026,368,318,0.8641304347826086
+fear,never eat this | 2020,51,51,1.0
+fear,never eat this | 2021,67,63,0.9402985074626866
+fear,never eat this | 2022,123,119,0.967479674796748
+fear,never eat this | 2023,235,229,0.9744680851063829
+fear,never eat this | 2024,338,319,0.9437869822485208
+fear,never eat this | 2025,598,556,0.9297658862876255
+fear,never eat this | 2026,85,81,0.9529411764705882
+fear,poison food | 2020,65,65,1.0
+fear,poison food | 2021,193,112,0.5803108808290155
+fear,poison food | 2022,221,212,0.9592760180995475
+fear,poison food | 2023,450,418,0.9288888888888889
+fear,poison food | 2024,594,558,0.9393939393939394
+fear,poison food | 2025,920,799,0.8684782608695653
+fear,poison food | 2026,108,100,0.9259259259259259
+fear,stop eating | 2020,5305,1919,0.3617342130065975
+fear,stop eating | 2021,6050,2049,0.3386776859504132
+fear,stop eating | 2022,10134,2652,0.2616933096506809
+fear,stop eating | 2023,16718,3406,0.20373250388802489
+fear,stop eating | 2024,23816,4065,0.17068357406785353
+fear,stop eating | 2025,48065,5775,0.12014979714969312
+fear,stop eating | 2026,992,830,0.8366935483870968
+fear,toxic food | 2020,136,117,0.8602941176470589
+fear,toxic food | 2021,187,178,0.9518716577540107
+fear,toxic food | 2022,424,374,0.8820754716981132
+fear,toxic food | 2023,940,705,0.75
+fear,toxic food | 2024,1323,958,0.7241118669690099
+fear,toxic food | 2025,2750,1381,0.5021818181818182
+fear,toxic food | 2026,354,270,0.7627118644067796
+fear,what happens when you eat | 2020,178,174,0.9775280898876404
+fear,what happens when you eat | 2021,216,207,0.9583333333333334
+fear,what happens when you eat | 2022,259,236,0.9111969111969112
+fear,what happens when you eat | 2023,423,346,0.817966903073286
+fear,what happens when you eat | 2024,1171,556,0.4748078565328779
+fear,what happens when you eat | 2025,6854,2181,0.3182083454916837
+fear,what happens when you eat | 2026,1000,524,0.524
+fear,worst foods | 2020,77,70,0.9090909090909091
+fear,worst foods | 2021,54,44,0.8148148148148148
+fear,worst foods | 2022,146,106,0.726027397260274
+fear,worst foods | 2023,376,248,0.6595744680851063
+fear,worst foods | 2024,620,388,0.6258064516129033
+fear,worst foods | 2025,1276,769,0.6026645768025078
+fear,worst foods | 2026,118,83,0.7033898305084746

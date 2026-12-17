@@ -1,0 +1,12 @@
+mode,category,topic_ids,n_topics,fear,total,n_videos,fear_pct,lift_pp,core_fear_pct,old_fear_pct,notes
+comments,GMO / bioengineered / industrial ingredients,"345, 653",2,505,598,226,84.44816053511705,66.14320834506577,87.86008230452676,87.9,GMO crops debate; 'Bioengineered' label alarm
+comments,Seed oils and industrial fats,"1451, 426, 706, 1360",4,640,837,350,76.46356033452808,58.1586081444768,80.03502626970229,78.7,Canola / rapeseed oil; Seed oils harmful? debate; Palm oil; Vegetable oil is bad
+comments,Organic / purity skepticism,387,1,270,387,244,69.76744186046511,51.46248967041383,69.53405017921148,66.7,Organic vs. pesticides
+comments,"Chemicals, pesticides, and additives","998, 1412, 923, 554, 122, 482, 696",7,1678,2885,1242,58.1629116117851,39.85795942173382,60.01330671989354,63.9,Chemicals in food; Red 40 / dye lakes; Red 40 (incl. ironic); Ban food dyes; US vs. Europe banned ingredients; US vs. EU Fanta formulation; Ingredient-scanner apps (Yuka)
+comments,Institutional distrust,"423, 1345, 808, 1185, 1331, 444, 1341",7,1434,2520,997,56.904761904761905,38.599809714710624,70.03058103975535,80.6,FDA approves what others ban; Big Pharma keeps us sick; Gates / WEF / elites; Depopulation / population control; Sickness is profitable; Never trust the government; 'They are trying to kill us'
+comments,Microplastics and contaminants,"854, 864, 1317",3,236,445,167,53.033707865168545,34.72875567511726,53.50877192982456,,Microplastics; Lead in dishes / pills; Radioactive / nuclear-waste seafood
+comments,Processed and fast-food avoidance,"258, 567",2,601,1156,605,51.98961937716263,33.68466718711135,57.1912013536379,,Ultra-processed food; Avoiding fast food
+comments,Toxicity and food-safety risk,"1076, 978, 56, 485",4,893,1722,761,51.85830429732869,33.553352107277405,54.19450631031923,83.8,Raw food / travel hygiene risk; Ceviche / raw shrimp illness; Food is poison / food poisoning; Worms found in food
+comments,Metabolic and chronic-health concern,"1293, 855, 29, 344, 370, 530",6,1310,2689,1000,48.71699516548903,30.41204297543775,48.86021505376344,77.4,Autoimmune disease; Inflammation; Cancer; Eczema / psoriasis flares; Fatty liver; Kidney disease / stones
+comments,"Detox, cleanses, and parasites","615, 462, 202",3,474,1003,428,47.25822532402791,28.95327313397663,46.93877551020408,,Parasites and parasite cleanses; Detox / heavy-metal binders; Activated charcoal
+comments,Body metrics and health anxiety,235,1,294,631,215,46.592709984152144,28.287757794100862,60.24390243902439,67.1,Weight/height adequacy
